@@ -141,31 +141,31 @@
 # m1.ride()
 
 #Hybrid inheritance
-class CEO:
-    def ceo_info(self):
-        print("CEO:Responsible for company strategy")
-
-class Manager(CEO):
-    def __init__(self):
-        CEO.ceo_info(self)
-    def manager_info(self):
-        print('Manager:Manages team and projects')
-
-class Employee(Manager):
-    def __init__(self):
-        Manager.manager_info(self)
-    def employee_info(self):
-        print("Employee:Works on tasks assigned")
-
-class Intern(CEO):
-    def __init__(self):
-        CEO.ceo_info(self)
-    def intern_info(self):
-        print("Intern:Assists with basic tasks")
-
-e1=Employee()
-e1.employee_info()
-e1.ceo_info()
-print()
-i1=Intern()
-i1.intern_info()
+# class CEO:
+#     def ceo_info(self):
+#         print("CEO:Responsible for company strategy")
+#
+# class Manager(CEO):
+#     def __init__(self):
+#         CEO.ceo_info(self)
+#     def manager_info(self):
+#         print('Manager:Manages team and projects')
+#
+# class Employee(Manager):
+#     def __init__(self):
+#         Manager.manager_info(self)
+#     def employee_info(self):
+#         print("Employee:Works on tasks assigned")
+#
+# class Intern(CEO):
+#     def __init__(self):
+#         CEO.ceo_info(self)
+#     def intern_info(self):
+#         print("Intern:Assists with basic tasks")
+#
+# e1=Employee()
+# e1.employee_info()
+# e1.ceo_info()
+# print()
+# i1=Intern()
+# i1.intern_info()
